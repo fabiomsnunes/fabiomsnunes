@@ -111,6 +111,7 @@ On WordPress.org since 2016 and part of the Portuguese WordPress community.
 
 **🎙️ Speaking**
 
+- **Porto Tech Hub 2026**: *WordPress in 2027: Reinventing a Giant in the Age of AI* (with Carlos Moreira)
 - **WordCamp Lisboa 2025**: [*What if the unexpected happens? Making sure your clients aren't left stranded*](https://lisboa.wordcamp.org/2025/session/e-se-acontecer-o-inesperado-garante-que-os-teus-clientes-nao-ficam-desamparados/)
 
 **🗂️ Organizing**
